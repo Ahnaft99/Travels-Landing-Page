@@ -285,3 +285,176 @@ body {
     transform: translateY(-5px); 
     box-shadow: 0 15px 25px rgba(0, 0, 0, 0.15); 
 }
+.details i{
+    margin-right: 10px;
+}
+.list{
+    display: flex;
+    width: 600px;
+}
+.Book h3{
+ font-size: 18px;
+ color: #5E6282;
+ font-family: "Poppins", sans-serif;
+}
+.Book-first{
+    padding-top: 100px;
+}
+.Book h2{
+    font-size: 50px;
+    color: #181E4B;
+    font-family: "Volkhov", sans-serif;
+    font-weight: bold;
+    width: 500px;
+    padding-bottom: 50px;
+}
+.list img{
+    width: 47px;
+    height: 48px;
+    margin-right: 20px;
+}
+.list-item h4{
+    font-size: 16px;
+    font-weight: bold;
+    font-family: "Poppins", sans-serif;
+    color: #5E6282;
+}
+.list-item p{
+    font-size: 16px;
+    font-weight: 400;
+    font-family: "Poppins", sans-serif;
+    color: #5E6282;
+    width: 327px;
+}
+.right img{
+    width: 16rem;
+    box-shadow: #fff;
+    margin-top: 40px;
+}
+.iconbg{
+    background-color: #F5F5F5;
+    width: 36px;
+    height: 34px;
+    border-radius: 50%;
+   
+}
+.iconbg i{
+   margin-top: 10px;
+}
+.iconlist{
+    display: flex;
+    gap: 20px;
+}
+#righttext{
+    margin-top: 40px;
+}
+#righttext p{
+    width: 300px;
+    font-size: 10px;
+}
+.testimonial-area {
+    padding: 80px 0;
+  }
+  
+  /* Left title */
+  .section-sub {
+    font-weight: bold;
+    letter-spacing: 2px;
+    font-size: 13px;
+    color: #9aa2b0;
+  }
+  
+  .section-title {
+    font-size: 48px;
+    font-weight: 700;
+    line-height: 1.2;
+    color: #0f1b40;
+  }
+  
+  /* Dots */
+  .dot {
+    width: 10px;
+    height: 10px;
+    background: #cbd0d8;
+    border-radius: 50%;
+    display: inline-block;
+  }
+  
+  .dot.active {
+    background: #0f1b40;
+  }
+  
+  /* Testimonial card */
+  .testimonial-card {
+    background: #fff;
+    border-radius: 20px;
+    width: 100%;
+    z-index: 2;
+    position: relative;
+  }
+  
+  .avatar-img {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    position: absolute;
+    top: -35px;
+    left: 30px;
+    border: 5px solid white;
+  }
+  
+  .review-text {
+    color: #667085;
+    font-size: 15px;
+    line-height: 1.6;
+  }
+  
+  /* Smaller card behind */
+  .small-card {
+    width: 80%;
+    padding: 15px 20px;
+    border-radius: 15px;
+    bottom: -70px;
+    right: 0;
+    background: #fafafa;
+  }
+  
+  /* Arrows */
+  .slide-btn-right,
+  .slide-btn-up {
+    background: #fff;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    cursor: pointer;
+  }
+  
+ 
+  
+  /* Logos */
+  .brands {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 60px;           /* spacing between logos */
+  }
+  
+  .brand-img {
+    width: 130px;        /* perfect size like UI */
+    opacity: 0.4;        /* light grey look */
+    transition: 0.3s ease-in-out;
+    filter: grayscale(100%);  /* same effect as screenshot */
+  }
+  
+  .brand-img:hover {
+    opacity: 1;
+    filter: grayscale(0);
+  }
+  
+.brands{
+    margin-top: 100px !important;
+}  
